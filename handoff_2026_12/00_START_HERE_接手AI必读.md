@@ -28,11 +28,13 @@
 ```bash
 mkdir -p ~/smartisan_work && cd ~/smartisan_work
 
-# ① 下载仓库最新文档与脚本（main 分支 zip，几 MB）
-curl -L -o repo_main.zip https://github.com/ODDSTEP/smartisan-icon-design-research/archive/refs/heads/main.zip
-unzip -q repo_main.zip
-mv smartisan-icon-design-research-main repo
-cd repo
+# ① 获取交接文档与工具脚本（二选一，都不用重复下）
+#   方式 A（最推荐）：如果用户已经把本地交接包 zip 发给你，直接解压它——里面已有全部文档、脚本、参考图、预览图与 v12 成品 512 包，跳过本步直接看第 4 节阅读顺序！
+#   方式 B（手头没有本地 zip、从零开始）：从同一个 Release 下载云端版交接包 handoff_package_local.zip（约 27MB，内容与本地交接包完全相同，含文档+工具+终版12 512 包）：
+curl -L -o handoff_package_local.zip https://github.com/ODDSTEP/smartisan-icon-design-research/releases/download/v12-handoff-20261226/handoff_package_local.zip
+unzip -q handoff_package_local.zip
+cd Smartisan图标_交接包
+# 注：也可以克隆/下载 GitHub 仓库 git 文档（注意仓库 main.zip 含早期分卷素材约 280MB，非必要不必下载）。
 
 # ② 下载 Release 大文件（全部免 token，整包 zip，不分卷）
 BASE="https://github.com/ODDSTEP/smartisan-icon-design-research/releases/download/v12-handoff-20261226"
@@ -65,7 +67,7 @@ done
 
 如担心下载不完整，可用仓库 `handoff_2026_12/SHA256SUMS.txt` 里的哈希校验：`sha256sum -c handoff_2026_12/SHA256SUMS.txt`。
 
-> 另外，用户发给你的**本地交接包 zip**（如果你是在 WorkBuddy 里收到用户上传的这个 zip）里面已经直接内置了：
+> 补充说明：本交接包同时以 `handoff_package_local.zip` 为名存放在同一个 GitHub Release 里（内容一致，哈希见 `05` 文档）。用户发给你的**本地交接包 zip** 里面已经直接内置了：
 > - 本目录全部 Markdown / CSV 文档、`tools/` 工具脚本、`ref_images/` 用户参考原图、`previews/` 预览图；
 > - **`v12_redraw_512px.zip`（终版12 全部 92 枚 512 图标）**。也就是说你先解压本地交接包，就能立刻看到当前最新成品，不必等几百 MB 的大包下完再干活。
 
