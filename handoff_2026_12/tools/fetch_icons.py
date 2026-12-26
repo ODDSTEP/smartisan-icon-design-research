@@ -21,10 +21,22 @@ import urllib.request
 
 MANIFEST_URL = "https://raw.githubusercontent.com/ODDSTEP/smartisan-icon-design-research/main/icons_library/INDEX/manifest.json"
 
-def http_get(url, timeout=120):
-    req = urllib.request.Request(url, headers={"User-Agent": "curl/7.88"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
+def http_get(url, timeout=120, retries=5):
+    import time
+    last_err = None
+    for attempt in range(1, retries + 1):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "curl/7.88"})
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read()
+        except Exception as e:
+            last_err = e
+            code = getattr(e, "code", None)
+            # 4xx（非 429）说明链接/权限本身有问题，快速失败；5xx/429/网络异常自动退避重试
+            if code is not None and 400 <= code < 500 and code != 429:
+                raise
+            time.sleep(2 * attempt)
+    raise RuntimeError(f"下载多次失败: {url} last_err={last_err}")
 
 def main():
     ap = argparse.ArgumentParser()
