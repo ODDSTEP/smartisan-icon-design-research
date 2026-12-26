@@ -29,3 +29,9 @@
 
 GitHub Release tag：`v12-handoff-20261226`
 `https://github.com/ODDSTEP/smartisan-icon-design-research/releases/tag/v12-handoff-20261226`
+
+## 四、第二次同步补充（2026-12-26 中午 · V3.1）
+
+- **新增弯路与废止标准档案**：[`handoff_2026_12/07_标准演变与弯路复盘档案_含被废止标准原文与错因.md`](./handoff_2026_12/07_标准演变与弯路复盘档案_含被废止标准原文与错因.md)。逐字保留被替换的旧标准原文并说明错因，补齐 V2 之后所有标准修正（含废止 V2 D7 尾句「判断不了就加语义底板」、拟物分寸 D4-1「材质拟物、符号克制」、去釉保护白本体、字标确定性合成、国徽禁 AI、10 个「理解偏用户意思」案例）。
+- **全量图标已直接入 git 仓库 `main` 分支 `icons_library/`**：工作树 **2512 个 PNG**（终版12 92 套 512+2048、V13/V12、第一版 42 图标到终版11 各代历史重绘与备选、官方原生原图/干净素材/等比 512 与 2048、两批高清化与皮皮喵历史差异版），带 `INDEX/manifest.json` 与逐包名免 token raw 直链，可按 `handoff_2026_12/tools/fetch_icons.py` 单张回溯下载。
+- **方式 B 接手入口**：[`handoff_2026_12/00_START_HERE_接手AI必读.md`](./handoff_2026_12/00_START_HERE_接手AI必读.md)（新号 WorkBuddy 直接 curl 该 raw 文件开始，无需本地交接 zip，不要全量 clone）。

@@ -27,3 +27,5 @@ open("out_512.png", "wb").write(b)
 # 2) AI 生成的工具箱提手洞被涂成背景色 -> 强制镂空
 fixed = carve_holes_by_bgcolor(im, bg_rgb=(220,227,236), tol=30, y_max_ratio=0.36, min_area=800)
 ```
+
+| `fetch_icons.py` | 命令行运行：`python3 fetch_icons.py --pkg <包名> --batch <批次子串> --size <512|2048|native|both|all> --out <目录>` | 免 token 从仓库 `icons_library/INDEX/manifest.json` 筛选图标并并发下载单张 512 或 2048，自动 MD5 校验（适合方式 B 按需拉取单枚或某代旧版） |

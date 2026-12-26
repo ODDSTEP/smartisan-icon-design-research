@@ -4,6 +4,7 @@
 >
 > - **跨账号 / 新 AI 接手**：先读 [`handoff_2026_12/00_START_HERE_接手AI必读.md`](./handoff_2026_12/00_START_HERE_接手AI必读.md)，再读用户原话全集（`06`）与 V3 硬规范（`02`）。
 > - **完整大文件（整包 zip，不分卷、免 token 直链下载）**：已上传至 GitHub Release [`v12-handoff-20261226`](https://github.com/ODDSTEP/smartisan-icon-design-research/releases/tag/v12-handoff-20261226)（终版12 512 成品与 2048 镜像母版、终版11 全量旧版母版、旧版变体汇总、历史补遗母版）。
+> - **二次同步新增（V3.1）**：弯路与废止标准复盘（含旧标准原文保留与错因）见 [`handoff_2026_12/07_标准演变与弯路复盘档案_含被废止标准原文与错因.md`](./handoff_2026_12/07_标准演变与弯路复盘档案_含被废止标准原文与错因.md)；**全量历史与现行图标（512 与 2048 双尺寸、多风格、各代旧版、官方原版/干净素材/高清化）已直接入库 [`icons_library/`](./icons_library/README_图标库总览与回溯指南.md)**，另附整包 Release [`icon-library-20261226`](https://github.com/ODDSTEP/smartisan-icon-design-research/releases/tag/icon-library-20261226)。
 >
 > **新旧冲突说明（旧文按用户要求保留不删）**：下方《SmartisanOS 图标设计研究精要》（基于官方 1502 包的统计考证）与 `V2` 方法论为**早期研究文档**。用于「批量重绘实战」时，与下方旧文存在以下冲突，**一律以 V3 文档为准**（完整 8 条裁定见 `handoff_2026_12/02` 第 5 节）：
 > 1. 旧文「等面积律 → 横竖长方形/圆角长方形」：实战已证明易误导成批量圆角矩形底板，V3 改为**同心异形/物理载体优先**；
